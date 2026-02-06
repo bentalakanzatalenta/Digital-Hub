@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Hub - Premium Account Marketplace</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #0f172a;
+            color: #f1f5f9;
+        }
+
+        .glass-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-5px);
+            border-color: #3b82f6;
+            box-shadow: 0 10px 25px -5px rgba(59, 130, 246, 0.2);
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #60a5fa, #a78bfa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 glass-card border-b border-white/10 px-6 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="w-10 h-10 bg-blue-600 rounded-xl flex items-center justify-center shadow-lg shadow-blue-500/20">
+                    <i class="fas fa-cube text-white text-xl"></i>
+                </div>
+                <span class="text-xl font-bold tracking-tight uppercase">DIGITAL <span class="text-blue-500">HUB</span></span>
+            </div>
+            
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+                <a href="#" class="hover:text-blue-400 transition">Katalog</a>
+                <a href="#" class="hover:text-blue-400 transition">Cara Beli</a>
+                <a href="#" class="hover:text-blue-400 transition">Testimoni</a>
+            </div>
+
+            <button class="bg-blue-600 hover:bg-blue-700 text-white px-5 py-2.5 rounded-xl text-sm font-semibold transition flex items-center gap-2 shadow-lg shadow-blue-500/25">
+                <i class="fas fa-shopping-cart"></i>
+                Cek Pesanan
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="max-w-7xl mx-auto px-6 pt-16 pb-12 text-center">
+        <h1 class="text-4xl md:text-6xl font-extrabold mb-6 leading-tight">
+            Akses Akun <span class="gradient-text">Premium Digital</span> <br>Instan & Terpercaya.
+        </h1>
+        <p class="text-slate-400 text-lg md:text-xl max-w-2xl mx-auto mb-10">
+            Dapatkan ChatGPT Plus, Midjourney, Claude Pro, dan berbagai tools digital lainnya dengan pembayaran QRIS otomatis.
+        </p>
+
+        <!-- Search Bar -->
+        <div class="max-w-xl mx-auto relative mb-12">
+            <i class="fas fa-search absolute left-5 top-1/2 -translate-y-1/2 text-slate-500"></i>
+            <input type="text" placeholder="Cari layanan digital favoritmu..." 
+                   class="w-full bg-slate-800/50 border border-white/10 rounded-2xl py-4 pl-14 pr-6 focus:outline-none focus:ring-2 focus:ring-blue-500 transition text-slate-200">
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="max-w-7xl mx-auto px-6 mb-12">
+        <div class="flex gap-4 overflow-x-auto no-scrollbar pb-2">
+            <button class="bg-blue-600 text-white px-6 py-2 rounded-full text-sm font-medium whitespace-nowrap">Semua</button>
+            <button class="glass-card text-slate-300 px-6 py-2 rounded-full text-sm font-medium whitespace-nowrap hover:bg-slate-800 transition">AI Tools</button>
+            <button class="glass-card text-slate-300 px-6 py-2 rounded-full text-sm font-medium whitespace-nowrap hover:bg-slate-800 transition">Graphics</button>
+            <button class="glass-card text-slate-300 px-6 py-2 rounded-full text-sm font-medium whitespace-nowrap hover:bg-slate-800 transition">Streaming</button>
+            <button class="glass-card text-slate-300 px-6 py-2 rounded-full text-sm font-medium whitespace-nowrap hover:bg-slate-800 transition">Education</button>
+        </div>
+    </section>
+
+    <!-- Product Grid -->
+    <section class="max-w-7xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 mb-24">
+        
+        <!-- Product Card 1 -->
+        <div class="glass-card rounded-3xl p-5 flex flex-col">
+            <div class="relative mb-4">
+                <div class="aspect-square bg-slate-800 rounded-2xl flex items-center justify-center overflow-hidden">
+                    <img src="https://api.dicebear.com/7.x/initials/svg?seed=ChatGPT&backgroundColor=10a37f" alt="ChatGPT" class="w-20 h-20">
+                </div>
+                <span class="absolute top-3 right-3 bg-green-500/20 text-green-400 text-[10px] font-bold px-2 py-1 rounded-lg border border-green-500/30 uppercase tracking-wider">Ready Stok</span>
+            </div>
+            <h3 class="text-xl font-bold mb-1">ChatGPT Plus</h3>
+            <p class="text-slate-400 text-sm mb-4 line-clamp-2">Akses model GPT-4o, DALL-E 3, dan fitur analisis data terbaru.</p>
+            <div class="mt-auto flex items-center justify-between">
+                <div>
+                    <span class="text-xs text-slate-500 line-through">Rp 350.000</span>
+                    <p class="text-lg font-bold text-blue-400">Rp 199.000</p>
+                </div>
+                <button onclick="openModal('ChatGPT Plus', 199000)" class="bg-white text-slate-900 h-10 w-10 rounded-xl flex items-center justify-center hover:bg-blue-500 hover:text-white transition">
+                    <i class="fas fa-plus"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Product Card 2 -->
+        <div class="glass-card rounded-3xl p-5 flex flex-col">
+            <div class="relative mb-4">
+                <div class="aspect-square bg-slate-800 rounded-2xl flex items-center justify-center overflow-hidden text-5xl">
+                    🎨
+                </div>
+                <span class="absolute top-3 right-3 bg-green-500/20 text-green-400 text-[10px] font-bold px-2 py-1 rounded-lg border border-green-500/30 uppercase tracking-wider">Ready Stok</span>
+            </div>
+            <h3 class="text-xl font-bold mb-1">Midjourney Pro</h3>
+            <p class="text-slate-400 text-sm mb-4 line-clamp-2">AI Generator gambar terbaik untuk kebutuhan profesional.</p>
+            <div class="mt-auto flex items-center justify-between">
+                <div>
+                    <span class="text-xs text-slate-500 line-through">Rp 450.000</span>
+                    <p class="text-lg font-bold text-blue-400">Rp 249.000</p>
+                </div>
+                <button onclick="openModal('Midjourney Pro', 249000)" class="bg-white text-slate-900 h-10 w-10 rounded-xl flex items-center justify-center hover:bg-blue-500 hover:text-white transition">
+                    <i class="fas fa-plus"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Product Card 3 -->
+        <div class="glass-card rounded-3xl p-5 flex flex-col">
+            <div class="relative mb-4">
+                <div class="aspect-square bg-slate-800 rounded-2xl flex items-center justify-center overflow-hidden text-5xl">
+                    🎬
+                </div>
+                <span class="absolute top-3 right-3 bg-green-500/20 text-green-400 text-[10px] font-bold px-2 py-1 rounded-lg border border-green-500/30 uppercase tracking-wider">Ready Stok</span>
+            </div>
+            <h3 class="text-xl font-bold mb-1">Netflix Premium</h3>
+            <p class="text-slate-400 text-sm mb-4 line-clamp-2">Nonton film kualitas 4K UHD tanpa iklan di semua perangkat.</p>
+            <div class="mt-auto flex items-center justify-between">
+                <div>
+                    <span class="text-xs text-slate-500 line-through">Rp 186.000</span>
+                    <p class="text-lg font-bold text-blue-400">Rp 35.000</p>
+                </div>
+                <button onclick="openModal('Netflix Premium', 35000)" class="bg-white text-slate-900 h-10 w-10 rounded-xl flex items-center justify-center hover:bg-blue-500 hover:text-white transition">
+                    <i class="fas fa-plus"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Product Card 4 -->
+        <div class="glass-card rounded-3xl p-5 flex flex-col">
+            <div class="relative mb-4">
+                <div class="aspect-square bg-slate-800 rounded-2xl flex items-center justify-center overflow-hidden text-5xl">
+                    ⚡
+                </div>
+                <span class="absolute top-3 right-3 bg-yellow-500/20 text-yellow-400 text-[10px] font-bold px-2 py-1 rounded-lg border border-yellow-500/30 uppercase tracking-wider">Limit</span>
+            </div>
+            <h3 class="text-xl font-bold mb-1">Canva Pro</h3>
+            <p class="text-slate-400 text-sm mb-4 line-clamp-2">Desain apa saja dengan akses penuh ke fitur premium.</p>
+            <div class="mt-auto flex items-center justify-between">
+                <div>
+                    <span class="text-xs text-slate-500 line-through">Rp 120.000</span>
+                    <p class="text-lg font-bold text-blue-400">Rp 45.000</p>
+                </div>
+                <button onclick="openModal('Canva Pro', 45000)" class="bg-white text-slate-900 h-10 w-10 rounded-xl flex items-center justify-center hover:bg-blue-500 hover:text-white transition">
+                    <i class="fas fa-plus"></i>
+                </button>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 bg-slate-900/50 py-12 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8 text-center md:text-left">
+            <div>
+                <div class="flex items-center gap-2 mb-4 justify-center md:justify-start">
+                    <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center">
+                        <i class="fas fa-cube text-white text-sm"></i>
+                    </div>
+                    <span class="text-lg font-bold uppercase">DIGITAL HUB</span>
+                </div>
+                <p class="text-slate-500 text-sm">Destinasi utama kebutuhan akun <br>digital premium terpercaya.</p>
+            </div>
+            <div class="flex gap-6 text-slate-400 text-xl">
+                <a href="#" class="hover:text-blue-400"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="hover:text-blue-400"><i class="fab fa-whatsapp"></i></a>
+                <a href="#" class="hover:text-blue-400"><i class="fab fa-tiktok"></i></a>
+            </div>
+            <p class="text-slate-600 text-xs">© 2026 Digital Hub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Checkout Modal -->
+    <div id="checkoutModal" class="fixed inset-0 z-[60] hidden flex items-center justify-center p-4">
+        <div class="absolute inset-0 bg-black/60 backdrop-blur-sm" onclick="closeModal()"></div>
+        <div class="glass-card bg-slate-900 w-full max-w-md rounded-3xl p-8 relative z-10 animate-in fade-in zoom-in duration-300">
+            <button onclick="closeModal()" class="absolute top-6 right-6 text-slate-500 hover:text-white">
+                <i class="fas fa-times"></i>
+            </button>
+            <h2 class="text-2xl font-bold mb-2">Checkout Instan</h2>
+            <p class="text-slate-400 text-sm mb-6">Lengkapi data untuk pengiriman pesanan Anda.</p>
+            <div class="bg-blue-600/10 border border-blue-500/20 rounded-2xl p-4 mb-6 flex justify-between items-center">
+                <div>
+                    <p class="text-xs text-blue-400 font-medium uppercase tracking-wider" id="modalProductName">Product Name</p>
+                    <p class="text-xl font-bold text-white" id="modalProductPrice">Rp 0</p>
+                </div>
+                <div class="text-blue-500 text-2xl">
+                    <i class="fas fa-shopping-bag"></i>
+                </div>
+            </div>
+            <form onsubmit="handleCheckout(event)" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-semibold text-slate-400 uppercase mb-2 ml-1">Email Pengiriman</label>
+                    <input type="email" required placeholder="nama@email.com" 
+                           class="w-full bg-slate-800 border border-white/10 rounded-xl py-3 px-4 focus:outline-none focus:ring-2 focus:ring-blue-500 transition text-slate-200">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold text-slate-400 uppercase mb-2 ml-1">No. WhatsApp</label>
+                    <input type="tel" required placeholder="0812xxxx" 
+                           class="w-full bg-slate-800 border border-white/10 rounded-xl py-3 px-4 focus:outline-none focus:ring-2 focus:ring-blue-500 transition text-slate-200">
+                </div>
+                <div class="pt-4">
+                    <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white py-4 rounded-xl font-bold transition shadow-lg shadow-blue-500/20">
+                        Bayar Sekarang via QRIS
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div id="toast" class="fixed bottom-10 left-1/2 -translate-x-1/2 z-[70] hidden">
+        <div class="bg-green-500 text-white px-6 py-3 rounded-2xl shadow-2xl flex items-center gap-3">
+            <i class="fas fa-check-circle"></i>
+            <span class="font-medium text-sm">Memproses pesanan...</span>
+        </div>
+    </div>
+
+    <script>
+        const modal = document.getElementById('checkoutModal');
+        const toast = document.getElementById('toast');
+
+        function openModal(name, price) {
+            document.getElementById('modalProductName').innerText = name;
+            document.getElementById('modalProductPrice').innerText = 'Rp ' + price.toLocaleString('id-ID');
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            modal.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+        function handleCheckout(e) {
+            e.preventDefault();
+            toast.classList.remove('hidden');
+            setTimeout(() => {
+                closeModal();
+                toast.classList.add('hidden');
+                alert("Pesanan berhasil dibuat untuk brand DIGITAL HUB!");
+            }, 1500);
+        }
+    </script>
+</body>
+</html>
